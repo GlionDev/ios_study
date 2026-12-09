@@ -192,6 +192,6 @@ import Playgrounds
     
     let array3 = [1, 2, 3, 4, 5]
     for (offset, element) in array3.enumerated() {
-        print(i)
+        print(offset, element)
     }
 }
